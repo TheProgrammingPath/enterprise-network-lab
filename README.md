@@ -70,9 +70,9 @@ Unplugged a legitimate PC and connected an unknown device to its port. The switc
 ![Intruder blocked](screenshots/intruder-blocked.png)
 
 **2. Failover test (redundancy)**
-Ran a continuous ping between departments while deleting the Dist1 → Access1 link. Rapid STP rerouted traffic through Dist2 with zero packets lost; only a brief latency spike (3–7 ms) was visible during the switchover.
+Ran a continuous ping between departments while deleting the Dist1 → Access1 link. Rapid STP rerouted traffic through Dist2 with zero packets lost; only a brief latency spike (3–7 ms) was visible during the switchover
 
-![Failover ping](screenshots/failover-ping.png)
+![Failover ping](screenshots/failover-ping%20(1).png)
 
 **3. Cross-department connectivity**
 All three departments reach each other through the router with 0% packet loss after convergence.
